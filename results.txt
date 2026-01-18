@@ -1,0 +1,13 @@
+模型评估指标：
+accuracy: 0.6068
+precision: 0.3696
+recall: 0.5000
+f1: 0.4250
+auc: 0.6549
+
+交叉验证结果：
+accuracy: 0.6953
+precision: 0.4764
+recall: 0.6393
+f1: 0.5438
+auc: 0.7557
